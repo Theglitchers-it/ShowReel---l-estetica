@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>TheGlitchers | Modern Art Manifesto</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;700;900&family=Playfair+Display:ital,wght@1,400;1,700&display=swap" rel="stylesheet">
+    
+    <style>
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: #050505; 
+            color: white; 
+            overscroll-behavior: none;
+            overflow-x: hidden;
+        }
+        ::-webkit-scrollbar { width: 0px; }
+        
+        .serif-italic { font-family: 'Playfair Display', serif; }
+
+        /* Cinema Grain - Overlay universale */
+        body::before {
+            content: "";
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background-image: url("https://grainy-gradients.vercel.app/noise.svg");
+            opacity: 0.05;
+            pointer-events: none;
+            z-index: 99;
+        }
+
+        .text-gradient {
+            background: linear-gradient(to bottom, #fff 40%, #71717a 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .glow-box {
+            box-shadow: 0 0 40px -15px rgba(255,255,255,0.1);
+        }
+
+        html.lenis { height: auto; }
+        .lenis.lenis-smooth { scroll-behavior: auto !important; }
+
+        .btn-premium {
+            position: relative;
+            overflow: hidden;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .btn-premium::after {
+            content: "";
+            position: absolute;
+            top: -50%; left: -100%;
+            width: 50%; height: 200%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+            transform: rotate(25deg);
+            transition: 0.8s;
+        }
+        @media (hover: hover) {
+            .btn-premium:hover::after { left: 150%; }
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <main id="main-content">
+        <section class="h-[100dvh] flex flex-col items-center justify-center text-center px-4 relative overflow-hidden">
+            <div id="hero-title" class="will-change-transform z-10">
+                <h2 class="serif-italic text-zinc-500 text-sm md:text-xl mb-2 md:mb-4 italic tracking-[0.2em] opacity-60">TheGlitchers Studio</h2>
+                
+                <div class="flex flex-col items-center">
+                    <span class="text-[4.5vw] md:text-[1.8rem] font-light tracking-[0.3em] uppercase opacity-40 mb-[-0.5rem] md:mb-[-1.5rem]">
+                        Trasformiamo il caos in
+                    </span>
+                    <h1 class="text-[14vw] md:text-[11rem] font-black tracking-tighter leading-none text-gradient uppercase">
+                        ESTETICA
+                    </h1>
+                </div>
+            </div>
+            <div class="absolute bottom-12 flex flex-col items-center opacity-20">
+                <div class="w-[1px] h-12 md:h-20 bg-gradient-to-b from-white to-transparent"></div>
+            </div>
+        </section>
+
+        <section class="relative h-[250vh] md:h-[300vh]">
+            <div class="sticky top-0 h-[100dvh] w-full flex flex-col items-center justify-center overflow-hidden px-6">
+                <span class="text-zinc-600 font-mono text-[8px] md:text-[10px] mb-4 md:mb-6 uppercase tracking-[0.5em]">Filosofia // 01</span>
+                <h1 id="scroll-text" class="text-[22vw] md:text-[14rem] font-black leading-none text-center select-none tracking-tighter will-change-transform">
+                    GLITCH
+                </h1>
+                <p class="mt-6 md:mt-10 text-zinc-500 font-light text-[10px] md:text-sm tracking-[0.2em] uppercase max-w-[280px] md:max-w-md text-center leading-relaxed">
+                    Prendiamo l'imperfezione e la eleviamo ad arte. <br class="hidden md:block"> 
+                    <span class="text-white italic serif-italic lowercase">Nulla è per caso.</span>
+                </p>
+            </div>
+        </section>
+
+        <section id="trigger-box" class="relative h-[250vh] md:h-[300vh]">
+            <div class="sticky top-0 h-[100dvh] w-full flex flex-col items-center justify-center overflow-hidden px-6">
+                <span class="text-zinc-600 font-mono text-[8px] md:text-[10px] mb-8 md:mb-10 uppercase tracking-[0.5em]">Dominio // 02</span>
+                <div id="expanding-box" class="w-32 h-32 md:w-48 md:h-48 border border-white/10 rounded-[30px] md:rounded-[40px] flex items-center justify-center relative glow-box bg-zinc-900/10 backdrop-blur-md overflow-hidden">
+                    <div id="inner-content" class="text-center opacity-0 scale-95 px-6 md:px-12 w-full">
+                        <h3 class="serif-italic text-3xl md:text-6xl mb-2 md:mb-4 italic">Alchimia</h3>
+                        <p class="text-zinc-500 text-[10px] md:text-sm leading-relaxed font-light tracking-wide max-w-[220px] md:max-w-xs mx-auto">
+                            Manipoliamo la realtà digitale. 
+                            <span class="text-white block mt-1">Il glitch è la nostra firma.</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="trigger-focus" class="relative h-[250vh] md:h-[350vh] bg-white text-black">
+            <div class="sticky top-0 h-[100dvh] w-full flex flex-col items-center justify-center overflow-hidden px-6">
+                <span class="text-zinc-400 font-mono text-[8px] md:text-[10px] mb-8 md:mb-10 uppercase tracking-[0.5em]">Eredità // 03</span>
+                <h2 id="blur-reveal-text" class="text-[13vw] md:text-[9rem] font-black tracking-tighter text-center leading-[0.85] uppercase">
+                    MODERN <br> <span class="serif-italic font-normal lowercase opacity-80">masterpiece.</span>
+                </h2>
+            </div>
+        </section>
+
+        <section class="h-[100dvh] flex flex-col items-center justify-center p-6 text-center bg-black relative">
+            <div class="mb-10 md:mb-12">
+                <span class="text-[8px] md:text-[10px] font-mono tracking-[0.8em] text-zinc-600 uppercase mb-3 block opacity-60">Manifesto</span>
+                <h2 class="text-[12vw] md:text-[8rem] font-black tracking-tighter leading-none mb-4">THEGLITCHERS</h2>
+                <div class="h-[1px] w-full bg-gradient-to-r from-transparent via-zinc-800 to-transparent"></div>
+            </div>
+            
+            <p class="text-base md:text-2xl font-light tracking-tight text-zinc-400 max-w-xs md:max-w-2xl mb-10 md:mb-16 leading-tight md:leading-normal">
+                Non ci adattiamo al mondo. <br class="md:hidden"> Lo riscriviamo secondo la nostra <span class="text-white italic serif-italic">visione d'élite.</span>
+            </p>
+
+            <button class="btn-premium w-full max-w-[260px] md:max-w-none md:w-auto px-12 py-5 md:px-16 md:py-6 bg-white text-black rounded-full font-bold text-[10px] uppercase tracking-[0.3em] transition-all active:scale-95 shadow-xl">
+                Crea il tuo glitch
+            </button>
+            
+            <p class="absolute bottom-8 w-full left-0 font-mono text-[7px] md:text-[8px] tracking-[0.4em] uppercase opacity-40 px-4">
+                © <span id="current-year"></span> TheGlitchers Studio // Art & Code Mastery
+            </p>
+        </section>
+    </main>
+
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+    <script>
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        const lenis = new Lenis({ 
+            duration: 1.5, // Leggermente più veloce per reattività mobile
+            easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+            smoothWheel: true,
+            smoothTouch: true,
+            touchMultiplier: 1.5
+        });
+        function raf(time) { lenis.raf(time); requestAnimationFrame(raf); }
+        requestAnimationFrame(raf);
+
+        const heroTitle = document.querySelector('#hero-title');
+        const textElement = document.querySelector('#scroll-text');
+        const box = document.querySelector('#expanding-box');
+        const innerContent = document.querySelector('#inner-content');
+        const blurText = document.querySelector('#blur-reveal-text');
+
+        // Text Split
+        const chars = textElement.innerText.split('');
+        textElement.innerHTML = '';
+        const letters = chars.map(char => {
+            const span = document.createElement('span');
+            span.innerText = char;
+            span.className = 'inline-block transition-all duration-700 ease-out';
+            span.style.opacity = '0';
+            span.style.filter = 'blur(10px)';
+            span.style.transform = 'translateY(30px)';
+            textElement.appendChild(span);
+            return span;
+        });
+
+        window.addEventListener('scroll', () => {
+            const scrollY = window.scrollY;
+            const wh = window.innerHeight;
+
+            // Hero
+            const p0 = Math.max(0, Math.min(1, scrollY / wh));
+            heroTitle.style.transform = `translateY(${scrollY * 0.3}px) scale(${1 + p0 * 0.05})`;
+            heroTitle.style.opacity = 1 - p0 * 1.8;
+
+            // Step 01
+            const s1 = textElement.closest('section');
+            let p1 = Math.max(0, Math.min(1, (scrollY - s1.offsetTop) / (s1.offsetHeight - wh)));
+            letters.forEach((s, i) => {
+                let lp = Math.max(0, Math.min(1, (p1 - (i/letters.length*0.4)) / 0.6));
+                s.style.opacity = lp;
+                s.style.filter = `blur(${(1-lp)*15}px)`;
+                s.style.transform = `translateY(${(1-lp)*30}px)`;
+            });
+
+            // Step 02 - Box Responsive
+            const s2 = document.querySelector('#trigger-box');
+            let p2 = Math.max(0, Math.min(1, (scrollY - s2.offsetTop) / (s2.offsetHeight - wh)));
+            if (p2 > 0) {
+                const isMobile = window.innerWidth < 768;
+                const baseW = isMobile ? 128 : 192;
+                const baseH = isMobile ? 128 : 192;
+                box.style.width = `calc(${baseW}px + ${p2 * 85}vw)`;
+                box.style.height = `calc(${baseH}px + ${p2 * 65}vh)`;
+                innerContent.style.opacity = Math.max(0, (p2 - 0.2) * 2);
+            }
+
+            // Step 03
+            const s3 = document.querySelector('#trigger-focus');
+            let p3 = Math.max(0, Math.min(1, (scrollY - s3.offsetTop) / (s3.offsetHeight - wh)));
+            blurText.style.filter = `blur(${(1 - p3) * 30}px)`;
+            blurText.style.opacity = p3;
+            blurText.style.letterSpacing = isNaN(p3) ? '0px' : `${(1 - p3) * (window.innerWidth < 768 ? 10 : 30)}px`;
+        });
+    </script>
+</body>
+</html>
